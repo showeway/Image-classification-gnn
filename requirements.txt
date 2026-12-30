@@ -1,0 +1,16 @@
+# 深度学习框架
+torch
+torchvision
+
+# 图神经网络（torch-geometric 的安装依赖 torch 版本，
+# 建议按官网 https://pytorch-geometric.readthedocs.io 给出的命令安装）
+torch-geometric
+
+# 数据处理与科学计算
+numpy
+scikit-learn
+scikit-image
+
+# 可视化与进度条
+matplotlib
+tqdm

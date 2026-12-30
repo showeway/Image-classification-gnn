@@ -1,0 +1,37 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# 数据集（体积过大，且可重新下载）
+data/
+*.tar.gz
+*.zip
+
+# 训练产物 / 日志 / 模型权重
+results/
+*.pth
+*.pt
+*.ckpt
+logs/
+
+# 分析生成的图片与报告
+tools/result/
+tools/result_piture/
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
