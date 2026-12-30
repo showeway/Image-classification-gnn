@@ -1,28 +1,26 @@
-# 运行环境：Python 3.14.7 (Anaconda) + CUDA 12.8
-# 以下为实际验证过的版本，建议按原版本安装
+# 运行环境：Python 3.10.22 (Anaconda) + CUDA 13.0
+# 以下为实际验证过的版本（crectivae conda 环境），建议按原版本安装
 #
 # 安装方式：
 #   pip install -r requirements.txt
 #
-# 说明：torch / torchvision 的 +cu128 为 CUDA 12.8 版本，
-# 若没有 NVIDIA 显卡，请把这两行换成 CPU 版本：
-#   pip install torch==2.11.0 torchvision==0.26.0
-# 或使用其他 CUDA 版本的 PyTorch 官方索引 https://download.pytorch.org/whl/
-
---extra-index-url https://download.pytorch.org/whl/cu128
+# 说明：
+# - torch / torchvision 默认安装即为 CUDA 版本，没有 NVIDIA 显卡时会自动用 CPU 运行。
+# - 若必须使用 Python 3.9：torch 2.14.x 要求 Python >= 3.10，
+#   3.9 最高只能装 torch==2.8.0 + torchvision==0.23.0（其余同版本可用）。
 
 # 深度学习框架
-torch==2.11.0+cu128
-torchvision==0.26.0+cu128
+torch==2.14.1
+torchvision==0.29.2
 
 # 图神经网络
 torch-geometric==2.8.1
 
 # 数据处理与科学计算
-numpy==2.5.5
-scikit-learn==1.10.0
-scikit-image==0.26.0
+numpy==2.2.6
+scikit-learn==1.7.2
+scikit-image==0.25.2
 
 # 可视化与进度条
-matplotlib==3.11.2
-tqdm==4.70.0
+matplotlib==3.10.9
+tqdm==4.70.2
